@@ -50,6 +50,36 @@
 }
 
 /*
+ * ========== BACKGROUND ==========
+ * Component: background image
+ * Purpose: set the full-page background image for the site.
+ */
+
+body {
+	background-color: transparent !important;
+	background-image: url("https://publish-01.obsidian.md/access/5271930620ebb1b2c1755ac9f6bc45d7/inspo_aesthetic/single_pg_tolman_1948-BLANK.png") !important;
+	background-size: cover !important;
+	background-repeat: no-repeat !important;
+	background-attachment: fixed !important;
+	background-position: center center !important;
+	min-height: 100vh !important;
+}
+
+html,
+.app-container,
+.site-body,
+.site-body-center-column,
+.site-body-center-column-inner,
+.published-container,
+.page-header,
+.site-header,
+.markdown-preview-view,
+.markdown-preview-section,
+.markdown-preview-sizer {
+	background-color: transparent !important;
+}
+
+/*
  * ========== TABLE OF CONTENTS ==========
  * Component: table of contents
  * Add TOC-specific styling rules here as needed.

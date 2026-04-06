@@ -11,14 +11,12 @@
             "id": "da3d84802bc49fa6",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "image",
               "state": {
-                "file": "AGENT_MEMORY.md",
-                "mode": "source",
-                "source": false
+                "file": "inspo_aesthetic/single_pg_tolman_1948-1.png"
               },
-              "icon": "lucide-file",
-              "title": "AGENT_MEMORY"
+              "icon": "lucide-image",
+              "title": "single_pg_tolman_1948-1"
             }
           }
         ]
@@ -182,14 +180,14 @@
       "publish:Publish changes...": false
     }
   },
-  "active": "494754473258beeb",
+  "active": "da3d84802bc49fa6",
   "lastOpenFiles": [
-    "publish.css",
+    "inspo_aesthetic/single_pg_tolman_1948.pdf",
     "inspo_aesthetic/tolman_1948.pdf",
     "inspo_aesthetic/single_pg_tolman_1948-BLANK.png",
-    "inspo_aesthetic/single_pg_tolman_1948-1.png",
-    "inspo_aesthetic/single_pg_tolman_1948.pdf",
     "AGENT_MEMORY.md",
+    "publish.css",
+    "inspo_aesthetic/single_pg_tolman_1948-1.png",
     "CSS/aesthetics.css",
     "CSS/template_removal.css",
     "CSS/table_of_contents.css",
@@ -197,7 +195,6 @@
     "CSS",
     "aesthetics.css",
     "table_of_contents.css",
-    "template_removal.css",
     "Musings of a Cognitive Scientist.md",
     "inspo_aesthetic/single_pg_tolman_1948-1-ezremove.png",
     "single_pg_tolman_1948-1-ezremove.png",
